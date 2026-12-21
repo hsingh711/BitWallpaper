@@ -21,8 +21,9 @@ desktop icons, and pulses with your music.
 - **Music reactive**: listens to what your speakers play (never the microphone). Every animation and
   overlay reacts to bass beats in its own way (scatter quickens, glitches burst, rain surges…).
 - **Picture editor**: frame exactly the part of your picture you want (drag and zoom a frame the
-  shape of your screen), rotate, mirror, and adjust brightness, contrast and saturation. Your original
-  picture is never changed.
+  shape of your screen), rotate, mirror, and adjust brightness, contrast and saturation. Resize it to
+  your screen's resolution (detected, or any size you type) by filling, fitting with bars, or
+  stretching, so a 720 × 720 picture can cover a 1920 × 1080 screen. Your original picture is never changed.
 - **Info box**: a frosted-glass box with the time and date; while a song plays, its album art,
   title, artist, progress and tempo (BPM), with an edge that glows on the beat. Choose its corner,
   size and background opacity, or switch it off.
@@ -50,9 +51,9 @@ Pages down the side, one row per setting, and a live preview of your desktop on 
 
 ![Settings window, Look page: the ten designs, cell size, colours and brightness](assets/screenshots/settings-look.png)
 
-| Motion | Picture editor |
+| Motion | Picture editor (resizing with Fit) |
 |---|---|
-| ![Settings window, Motion page: animation, its sliders, speed and the overlay](assets/screenshots/settings-motion.png) | ![Picture editor: drag and zoom a frame the shape of the screen, turn, flip and adjust colour](assets/screenshots/settings-editor.png) |
+| ![Settings window, Motion page: animation, its sliders, speed and the overlay](assets/screenshots/settings-motion.png) | ![Picture editor resizing a square picture to the 1920 × 1080 screen with Fit: the whole picture with dark bars at the sides](assets/screenshots/settings-editor.png) |
 
 ## Built with
 | Language | Used for |
@@ -128,7 +129,7 @@ flowchart LR
 |---|---|
 | **main** | Starts everything and runs the loop: decides when to draw a frame, when to freeze (an app covers the desktop, the screen is locked or off, on battery), and handles the tray and the settings window. |
 | **settings** | Every setting in one list: reads and saves them, keeps a copy of your picture, turns "start with Windows" on and off, and tells the settings window which choices exist. |
-| **image** | Opens your picture, applies your edits (crop, zoom, turn, mirror, brightness, contrast, saturation) without touching the original, and works out one colour per character cell. |
+| **image** | Opens your picture, applies your edits (crop, zoom, turn, mirror, resize to a resolution by fill, fit or stretch, brightness, contrast, saturation) without touching the original, and works out one colour per character cell. |
 | **design** | The ten designs: the grid of cells, the characters or shapes, the font, and the shader piece that draws a cell. |
 | **animation** | The six animations and six overlays: how cells change over time, how fast, the two sliders of each, and how each reacts to a beat. |
 | **render** | Draws the wallpaper on the graphics card, one small square per cell in a single pass, and copies frames out for the settings window's preview. |
