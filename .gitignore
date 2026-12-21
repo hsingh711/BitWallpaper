@@ -1,0 +1,16 @@
+# Build output
+/target/
+
+# Private: the source code, build files, project docs and test picture are not published
+/src/
+/ui/
+/build.rs
+/app.manifest
+/Cargo.toml
+/Cargo.lock
+/OVERSEER.md
+/DESIGN.md
+/EXPLANATION.md
+/MEMORY.md
+/LOG.md
+/assets/test.jpg
