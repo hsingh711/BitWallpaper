@@ -147,7 +147,7 @@ flowchart LR
 The source code is private; this page describes what it does.
 
 ## Requirements
-- Windows 11, primary monitor (the settings window uses Microsoft Edge WebView2, built into Windows 11)
+- Windows 11, one or more monitors (the settings window uses Microsoft Edge WebView2, built into Windows 11)
 
 ## Source code
 The source code is private. This repository holds the project's description, screenshots, logo and credits.

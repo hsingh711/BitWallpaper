@@ -14,9 +14,10 @@ your data to us or to anyone else.
   with "React to music".
 - **What's playing, from Windows' media controls:** title, artist, album art, playback position.
   This can come from any app that reports to Windows, including a web browser. It is shown in the
-  info box and not saved. Anyone who can see your screen can see it; you can hide the info box.
+  info box and not saved. It is read while the app runs, even with the info box hidden. Anyone who can see your
+  screen can see the info box; you can hide it.
 - **Open windows.** To know whether the desktop is visible, the app checks which windows are open,
-  including their type and title. This is not saved or sent.
+  including their type. This is not saved or sent.
 - **Lock, display and power state**, to pause or save battery.
 - **The picture you choose.**
 
@@ -26,6 +27,8 @@ your data to us or to anyone else.
   such as the date or location a photo was taken.
 - Data kept by Microsoft Edge WebView2, which displays the settings window.
 - If you turn on "Start with Windows", a Windows startup entry.
+- A crash log of at most 64 KB (time, app version and the place in the code). It is never sent.
+- A copy of any starter picture you try.
 
 These stay on your PC. Uninstalling normally removes the app's files; if a `BitWallpaper` folder
 remains in `%APPDATA%` or `%LOCALAPPDATA%`, you can delete it.
