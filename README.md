@@ -51,9 +51,9 @@ Pages down the side, one row per setting, and a live preview of your desktop on 
 
 ![Settings window, Look page: the ten designs, cell size, colours and brightness](assets/screenshots/settings-look.png)
 
-| Motion | Picture editor (resizing with Fit) |
+| Motion | Picture editor |
 |---|---|
-| ![Settings window, Motion page: animation, its sliders, speed and the overlay](assets/screenshots/settings-motion.png) | ![Picture editor resizing a square picture to the 1920 × 1080 screen with Fit: the whole picture with dark bars at the sides](assets/screenshots/settings-editor.png) |
+| ![Settings window, Motion page: animation, its sliders, speed and the overlay](assets/screenshots/settings-motion.png) | ![Picture editor: turn and flip, resize to the screen with Fill, Fit or Stretch, and a frame to drag over the picture](assets/screenshots/settings-editor.png) |
 
 ## Built with
 | Language | Used for |
