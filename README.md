@@ -1,11 +1,11 @@
-# BitWallpaper
+# Bit Wallpaper
 
-![BitWallpaper](assets/logo.svg)
+![Bit Wallpaper](assets/logo.svg)
 
 A Windows 11 live wallpaper that redraws your picture as animated, coloured characters behind the
 desktop icons, and pulses with your music.
 
-![BitWallpaper on the desktop: a sunset picture drawn in coloured ASCII characters, with the info box in the top right showing the time, date and the song playing](assets/screenshots/wallpaper.png)
+![Bit Wallpaper on the desktop: a sunset picture drawn in coloured ASCII characters, with the info box in the top right showing the time, date and the song playing](assets/screenshots/wallpaper.png)
 
 <sub>The demo picture and song are made up for these screenshots.</sub>
 
@@ -68,7 +68,7 @@ the speakers), Windows media controls (the song playing), and WebView2 through
 [wry](https://github.com/tauri-apps/wry) (the settings window).
 
 ## Architecture
-BitWallpaper is two programs. `bitwallpaper.exe` runs all the time and draws the wallpaper;
+Bit Wallpaper is two programs. `bitwallpaper.exe` runs all the time and draws the wallpaper;
 `bitwallpaper-settings.exe` runs only while the settings window is open.
 
 ```mermaid

@@ -1,11 +1,11 @@
-# BitWallpaper privacy policy
+# Bit Wallpaper privacy policy
 
 Effective date: 2026-12-22  
 Publisher: hsingh711  
 Contact: harjeev.singh14934@gmail.com
 
 ## Summary
-BitWallpaper works entirely on your PC. It has no account, ads or analytics, and it does not send
+Bit Wallpaper works entirely on your PC. It has no account, ads or analytics, and it does not send
 your data to us or to anyone else.
 
 ## What the app reads, and why
