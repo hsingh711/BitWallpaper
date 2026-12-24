@@ -140,7 +140,7 @@ flowchart LR
 | **media** | Asks Windows what is playing: title, artist, cover art and position, from any player that shows in the media controls. |
 | **watch** | Notices when an app window covers the desktop, so the wallpaper can freeze and use nothing. |
 | **desktop** | Finds the layer between the desktop picture and the icons, where the wallpaper is drawn. |
-| **tray, icon** | The tray icon and its menu; the dodecahedron icon is drawn in code. |
+| **tray, icon** | The tray icon and its menu; the pixel "b" icon is drawn in code. |
 | **protocol** | How the two programs talk: short messages for settings, and shared memory for preview frames. |
 | **settings window** | A small window hosting the settings page; passes your changes to the wallpaper and shows its live preview. |
 | **settings page** | The pages, sliders and choices you see, and the picture editor. |
